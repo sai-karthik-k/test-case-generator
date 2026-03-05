@@ -1,0 +1,27 @@
+chunking:
+  overlap_tokens: 50
+  similarity_threshold: 0.75
+  size_tokens: 350
+generation:
+  batch_size: 3
+  llm_context_window: 6000
+  llm_temperature: 0.1
+  testrail_columns:
+  - Title
+  - Type
+  - Preconditions
+  - Steps
+  - Expected Result
+models:
+  embedding: C:/Users/SaiKarthik.K/embeddinggemma-300m
+  llm: llama3.1:8b
+paths:
+  chunks_file: data/chunks/chunks.jsonl
+  existing_tests: C:/Users/SaiKarthik.K/Downloads/effects render manual - TestRail.csv
+  jira_candidates: C:/Users/SaiKarthik.K/Downloads/Effects Render Bugs (JIRA for AVID
+    Engineering).csv
+  jira_normalized: data/jira/jira_normalized.csv
+  output_file: output/generated_tests.csv
+  partial_results: output/partial_results.csv
+rate_limits:
+  batch_size: 20

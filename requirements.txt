@@ -1,0 +1,13 @@
+PyMuPDF
+nltk==3.8.1
+sentence-transformers==3.0.1
+faiss-cpu
+ollama==0.3.3
+transformers==4.45.1
+pandas==2.2.2
+pyyaml==6.0.2
+tenacity==9.0.0
+torch==2.4.1
+numpy==1.26.4
+scikit-learn==1.5.1
+openpyxl==3.1.5  # Added for Excel export
