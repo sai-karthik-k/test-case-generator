@@ -94,6 +94,9 @@ The system follows a **Retrieval-Augmented Generation pipeline**:
                       v
           Generated Test Cases (CSV/Excel)
 ```
+---
+
+<img width="1189" height="414" alt="image" src="https://github.com/user-attachments/assets/f68f7073-1acd-4efa-9f9f-1772e5d372fd" />
 
 ---
 
