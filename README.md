@@ -1,8 +1,8 @@
-# C++ Test Case Generator using RAG
+# Test Case Generator using RAG
 
 ## Overview
 
-The **C++ Test Case Generator using Retrieval-Augmented Generation (RAG)** is an AI-powered system designed to automatically generate **manual test cases for C++ software modules** using documentation and historical defect data.
+The **Test Case Generator using Retrieval-Augmented Generation (RAG)** is an AI-powered system designed to automatically generate **manual test cases for C++ software modules** using documentation and historical defect data.
 
 The system analyzes:
 
